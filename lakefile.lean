@@ -20,10 +20,10 @@ open Lake DSL
 -/
 
 require LPCore from git "https://github.com/leanprover/lp-core" @
-  "8b6d241bc84e54357aa6628f1b18ff795d53de7e"
+  "e4fee1520c35548854cff01f7a803dc6e72ab42a"
 
 require LPTactic from git "https://github.com/leanprover/lp-tactic" @
-  "86634295a1fa2b45110a680215e208b16f40cd33"
+  "c268ec61132ef38a2beb51656d65c4c7fb8475e2"
 
 package LPBackendSoplexJSON
 
